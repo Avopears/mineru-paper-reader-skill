@@ -1,0 +1,4 @@
+interface:
+  display_name: "MinerU Paper Reader"
+  short_description: "Read research PDFs via MinerU flash or precision APIs."
+  default_prompt: "Use $mineru-paper-reader to parse a paper PDF with MinerU and summarize the key methods."
